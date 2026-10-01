@@ -24,8 +24,9 @@ MSc in Telecommunication Engineering at ETSIT, Universidad Politécnica de Madri
 > [doi:10.3390/app16189253](https://doi.org/10.3390/app16189253)
 
 A live video mixer built as containerized microservices instead of dedicated hardware. The
-measured result: no throughput penalty against a single-node deployment, and **1.8 s automatic
-recovery from a node failure with zero dropped frames** in the programme output.
+measured result: in a single-node deployment, containerization and orchestration add no
+appreciable processing overhead, and **a failed camera feed recovers on its own in about 1.8 s
+while the live programme stays on air**.
 
 I am the first author, and the sole contributor for software, formal analysis, investigation
 and the original manuscript, as recorded in the paper's CRediT statement. I built the system,
